@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">dico_dev</string>
+    <string name="title_activity_main">dico_dev</string>
+    <string name="package_name">com.dga_Dico_Dev.app</string>
+    <string name="custom_url_scheme">com.dga_Dico_Dev.app</string>
+</resources>
